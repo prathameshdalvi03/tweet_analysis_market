@@ -1,0 +1,9 @@
+twitter:
+  query: "(#nifty50 OR #sensex OR #intraday OR #banknifty) since:2025-09-23"
+  limit: 2000
+
+storage:
+  raw_csv: "storage/raw_tweets.csv"
+  clean_csv: "storage/clean_tweets.csv"
+  parquet: "storage/clean_tweets.parquet"
+  plots: "storage/top_words.png"
